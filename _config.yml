@@ -38,7 +38,7 @@ improve_content: https://github.com/Phlow/feeling-responsive/edit/gh-pages
 # Example: <img src="{{ site.urlimg }}{{ post.image.title }}" />
 # Markdown-Example for posts ![Image Text]({{ site.urlimg }}image.jpg)
 #
-urlimg: 'https://is-enes3.github.io/ENES-RI-Website/images/'
+urlimg: 'https://is-enes3.github.io/ENES-RISe-Website/images/'
 
 
 # This plops a logo on the front banner, unwanted and ugly
