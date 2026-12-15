@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "WP3 (NA2): Community Engagement"
+title: "WP3: HPC adaptation, computational performance evaluation, and workflow enhancement"
 # subheadline: ISENES3 Work Summary
 # teaser: The work we do in ISENES3
 header:
@@ -22,6 +22,8 @@ header:
     image_fullwidth: "banniere_about_is-enes.jpg"
 
 ---
+OLD IS-ENES3 content:
+
 WP3/NA2 aims at further engaging with the community of users of IS-ENES services. This will be done through widening the user base through training, engaging the community in co-constructing standards and expressing needs, and engaging the younger generation in interdisciplinary approaches. Target users will be the climate researchers and the vulnerability, impacts and adaptation (VIA) researchers. WP3/NA2 will also target societal innovation through the emerging climate service providers.
 
 The first objective of this WP is to **widen the IS-ENES user community** especially toward new science, as well as towards industry and societal users, strengthening the innovation dimension of the IS-ENES3 project. A two-way dialogue is sought, aimed at enhancing the responsiveness of IS-ENES3 to communities and developing wider participation, particularly outside of academia. Prominent targets include VIA researchers, the Copernicus Programme and the fast developing climate services industry.

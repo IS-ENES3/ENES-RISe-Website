@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "WP4 (NA3): Networking on Models, Tools and efficient use of HPC"
+title: "WP4: Data distribution, metadata services, and standards"
 # subheadline: ISENES3 Work Summary
 # teaser: The work we do in ISENES3
 header:
@@ -22,6 +22,9 @@ header:
     image_fullwidth: "banniere_about_is-enes.jpg"
 
 ---
+
+OLD IS-ENES3 content:
+
 For the climate research community in Europe, models and tools make up the main research infrastructure for pushing forward the boundaries of climate science. This networking work-package is required to ensure that the partners develop those models and tools in a sustainable way for the benefit of as wide a community as possible based on user requirements. This IS-ENES3 Networking Activity differs compared with the objectives of ISENES2 both through a new work-package structure and through a greater emphasis on Networking Activities supporting the Joint Research Activities.
 
 WP4/NA3 will look to find **new ways to exploit available hardware and software technologies**, not only for HPC applications, but also in new areas such as machine learning and artificial intelligence (AI). Another new opportunity is to provide networking support to **develop a new community infrastructure for modelling sea ice** that will be adopted by the members of the NEMO consortium. For the NEMO ocean model, the consortium will be strengthened through investment in an improved testing infrastructure to encourage wider adoption.

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "WP1: Coordination, dissemination and management of IS-ENES3"
+title: "WP1: Project management, coordination, and sustainability"
 # subheadline: ISENES3 Work Summary
 # teaser: The work we do in ISENES3
 header:
@@ -22,6 +22,8 @@ header:
     image_fullwidth: "banniere_about_is-enes.jpg"
 
 ---
+
+OLD IS-ENES3 content:
 
 The main objective of this work package (WP) is to ensure an effective, smooth and high-quality implementation of the project, with respect to both general administrative and management practices that are expected for projects funded via the EC programmes, and with respect to financial management.
 

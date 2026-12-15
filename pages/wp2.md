@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "WP2 (NA1): Governance, Sustainability and Innovation"
+title: "WP2: Efficient usage of state-of-the-art European Earth system models and related tools"
 # subheadline: ISENES3 Work Summary
 # teaser: The work we do in ISENES3
 header:
@@ -22,6 +22,8 @@ header:
     image_fullwidth: "banniere_about_is-enes.jpg"
 
 ---
+
+OLD IS-ENES3 content:
 
 WP2/NA1 addresses the objective for IS-ENES3 to purse integration of the community and prepare for sustainability through relationships with stakeholder partners and governance and leading the IS-ENES3 strategy on innovation.
 
