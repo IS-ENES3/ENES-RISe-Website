@@ -25,6 +25,7 @@ author: 'Anna Peregon, Sara Carbonell and Valeriu Predoi'
 
 # This URL is the main address for absolute links. Don't include a slash at the end.
 #
+# when final deploying make baseurl: empty and pop the permanent domain in url:
 url: ''
 baseurl: 'https://is-enes3.github.io/ENES-RISe-Website'
 
