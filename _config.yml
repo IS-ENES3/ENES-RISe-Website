@@ -25,7 +25,7 @@ author: 'Anna Peregon, Sara Carbonell and Valeriu Predoi'
 
 # This URL is the main address for absolute links. Don't include a slash at the end.
 #
-url: 'https://is.enes.org'
+url: 'https://is-enes3.github.io/ENES-RISe-Website'
 baseurl: ''
 
 # This is for the editing function in _/includes/improve_content
