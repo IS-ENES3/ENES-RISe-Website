@@ -2,7 +2,7 @@
   url: "/"
   side: left
 
-- title: "About IS-ENES3"
+- title: "About ENES-RISe"
   url: "/about-isenes3/"
   side: left
   dropdown:
@@ -13,18 +13,25 @@
   - title: "Partners"
     url: "/partners/"
 
-- title: "Events and News"
-  url: "/events-and-news/"
+- title: "Work Packages"
+  url: "/work-packages/"
   side: left
   dropdown:
-  - title: "Access Calls"
-    url: "/access-calls"
-  - title: "Training"
-    url: "/training"
-  - title: "Workshops"
-    url: "/workshops"
-  - title: "Newsletters"
-    url: "/newsletters"
+  - title: "WP1 Project management"
+    url: "/wp1"
+  - title: "WP2 European ESMs"
+    url: "/wp2"
+  - title: "WP3 HPCs"
+    url: "/wp3"
+  - title: "WP4 Data"
+    url: "/wp4"
+  - title: "WP5 Compute Services"
+    url: "/wp5"
+  - title: "WP6 ESMValTool"
+    url: "/wp6"
+  - title: "WP7 Communication"
+    url: "/wp7"
+
 
 - title: "Services on Models & Tools"
   url: "/services-models-tools/"
