@@ -5,7 +5,7 @@ title: "Work Packages"
 # teaser: The work we do in ISENES3
 header:
    image_fullwidth: "banniere_archive.jpg"
-permalink: "/wp1/"
+permalink: "/work-packages/"
 categories:
     - design
 tags:
