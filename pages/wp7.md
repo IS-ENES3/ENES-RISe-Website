@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "WP7 (VA2): Data standards, distribution and processing services"
+title: "WP7: Communication, dissemination, and community engagement"
 # subheadline: ISENES3 Work Summary
 # teaser: The work we do in ISENES3
 header:
@@ -22,6 +22,8 @@ header:
     image_fullwidth: "banniere_about_is-enes.jpg"
 
 ---
+
+OLD IS-ENES3 content:
 
 WP7/VA2 will provide access to the new CMIP6 data as via the ESGF European data nodes. The infrastructure will continue to provide access to the whole ESGF database, including previous CMIP5 and CORDEX data but also observations under the Obs4MIPs project and reanalyzes under the Ana4MIPs project. Basic functions will support discovery, download, documentation, and support services to users. The climate4impact platform will provide an easier access to a subset of ESGF data, including advanced services on visualization, computation of indices and downscaling needed by the wider community working on climate impacts.
 

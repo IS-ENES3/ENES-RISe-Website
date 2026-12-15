@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "WP6 (VA1): on European ESMs and Software Tools"
+title: "WP6: Earth system model evaluation and analysis"
 # subheadline: ISENES3 Work Summary
 # teaser: The work we do in ISENES3
 header:
@@ -22,6 +22,8 @@ header:
     image_fullwidth: "banniere_about_is-enes.jpg"
 
 ---
+
+OLD IS-ENES3 content:
 
 WP6/VA1 will provide an easy access to European Earth system model information and software. Beyond information on the European ESMs participating to CMIP5/6 and their documentation, IS-ENES3 will provide access and service on three European ESMs and the NEMO European ocean model, platform all used beyond their national groups.
 

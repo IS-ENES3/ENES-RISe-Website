@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "WP5 (NA4): Networking on data and model evaluation"
+title: "WP5: Compute services and portals"
 # subheadline: ISENES3 Work Summary
 # teaser: The work we do in ISENES3
 header:
@@ -22,6 +22,8 @@ header:
     image_fullwidth: "banniere_about_is-enes.jpg"
 
 ---
+
+OLD IS-ENES3 content:
 
 IS-ENES3 third objective requires the dissemination of, and timely access to, data and information of all kinds relevant for the climate research community and a broad portion of the impact community. To that end, WP5/NA4 aims at identifying and when possible defining connections around the data, metadata and “data centric compute” activities in Europe and worldwide.
 
