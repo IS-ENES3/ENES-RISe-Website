@@ -45,6 +45,15 @@
   - title: "Newsletters"
     url: "/newsletters"
 
+- title: "Model Evaluation"
+  url: "/model-evaluation/"
+  side: left
+  dropdown:
+  - title: "ESMValTool"
+    url: "/esmvaltool"
+  - title: "Eval Training"
+    url: "/eval-training"
+
 
 - title: "Services on Models & Tools"
   url: "/services-models-tools/"
