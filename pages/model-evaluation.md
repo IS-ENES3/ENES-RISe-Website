@@ -27,3 +27,13 @@ widget2:
   url: 'https://is-enes3.github.io/ENES-RISe-Website/eval-training/'
   image: picto_Training.png
   text: 'Browse through our training material on software and model data'
+widget3:
+  title: "Other eval tools"
+  url: 'https://is-enes3.github.io/ENES-RISe-Website/esmvaltool/'
+  image: picto_Access_Calls.png
+  text: 'Dedicated access to ESMValTool'
+widget4:
+  title: "Other eval tools training"
+  url: 'https://is-enes3.github.io/ENES-RISe-Website/eval-training/'
+  image: picto_Training.png
+  text: 'Browse through our training material on software and model data'
