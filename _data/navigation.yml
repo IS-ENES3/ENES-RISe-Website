@@ -45,17 +45,7 @@
   - title: "Newsletters"
     url: "/newsletters"
 
-- title: "Model Evaluation"
-  url: "/model-evaluation/"
-  side: left
-  dropdown:
-  - title: "ESMValTool"
-    url: "/esmvaltool"
-  - title: "Eval Training"
-    url: "/eval-training"
-
-
-- title: "Services on Models & Tools"
+- title: "Models & Tools"
   url: "/services-models-tools/"
   side: left
   dropdown:
@@ -66,7 +56,7 @@
   - title: "Common Software Tools"
     url: "/smt-common-software-tools"
 
-- title: "Services on Data & Metadata"
+- title: "Data & Metadata"
   url: "/services-data-metadata/"
   side: left
   dropdown:
@@ -78,6 +68,15 @@
     url: "/sdm-access-metadata"
   - title: "How to Provide Data?"
     url: "/sdm-how-to-provide-data"
+
+- title: "Model Evaluation"
+  url: "/model-evaluation/"
+  side: left
+  dropdown:
+  - title: "ESMValTool"
+    url: "/esmvaltool"
+  - title: "Eval Training"
+    url: "/eval-training"
 
 - title: "Dissemination"
   url: "/dissemination/"
