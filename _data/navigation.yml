@@ -32,6 +32,19 @@
   - title: "WP7 Communication"
     url: "/wp7"
 
+- title: "Events and News"
+  url: "/events-and-news/"
+  side: left
+  dropdown:
+  - title: "Access Calls"
+    url: "/access-calls"
+  - title: "Training"
+    url: "/training"
+  - title: "Workshops"
+    url: "/workshops"
+  - title: "Newsletters"
+    url: "/newsletters"
+
 
 - title: "Services on Models & Tools"
   url: "/services-models-tools/"
