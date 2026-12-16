@@ -70,7 +70,7 @@
     url: "/sdm-how-to-provide-data"
 
 - title: "Model Evaluation"
-  url: "/model-evaluation/"
+  url: "/model-eval/"
   side: left
   dropdown:
   - title: "ESMValTool"
